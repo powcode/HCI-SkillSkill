@@ -1,3 +1,36 @@
-nav{
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbarContainer{
+    
+    width: 80%;
+    height: 10vh;
+    border: 1px solid black;
     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbarContainer .navbarLogo{
+    width:100px;
+    height: 50px;
+  
+    background-image: url("../image/Logo.png");
+    background-size: cover;
+}
+
+.navbarContainer .navbarMenu  ul{
+    display: flex;
+    gap: 20px;
+}
+
+.navbarContainer .navbarMenu ul li{
+    list-style:  none;
+}
+
+.navbarContainer .navbarMenu ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
 }
